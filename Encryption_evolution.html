@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Evolution of Encryption</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --primary:#0c0c0c;
+    --primary-dark:#090909;
+    --text:#222222;
+    --sub:#475569;
+    --card:#f8fafc;
+    --border:#e2e8f0;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+    line-height:1.7;
+    font-size:16px;
+  }
+  h1,h2,h3{
+    font-family:'Poppins', sans-serif;
+    color:var(--text);
+    line-height:1.3;
+  }
+  .wrap{
+    max-width:900px;
+    margin:0 auto;
+    padding:0 20px;
+  }
+  a{color:var(--primary);}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(180deg,#eef2ff 0%, #ffffff 100%);
+    border-bottom:1px solid var(--border);
+    padding:64px 0 48px;
+    text-align:center;
+  }
+  .hero h1{
+    font-size:2.2rem;
+    font-weight:700;
+    margin:0 0 12px;
+  }
+  .hero h3{
+    font-weight:500;
+    color:var(--sub);
+    font-size:1.1rem;
+    margin:0 0 24px;
+  }
+  .meta{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+    color:var(--sub);
+    font-size:0.9rem;
+  }
+  .meta span{
+    background:#fff;
+    border:1px solid var(--border);
+    padding:6px 14px;
+    border-radius:20px;
+  }
+
+  /* Sections */
+  section{
+    padding:44px 0;
+    border-bottom:1px solid var(--border);
+  }
+  section:last-of-type{border-bottom:none;}
+  h2{
+    font-size:1.5rem;
+    margin-bottom:6px;
+    color:var(--primary-dark);
+  }
+  .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:1px;
+    font-size:0.75rem;
+    color:var(--primary);
+    font-weight:600;
+    margin-bottom:6px;
+  }
+  h3.sub{
+    font-size:1rem;
+    color:var(--sub);
+    font-weight:600;
+    margin:18px 0 6px;
+  }
+  p{margin:0 0 14px;}
+
+  .card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:22px 24px;
+    box-shadow:0 1px 3px rgba(0,0,0,0.04);
+    margin:18px 0;
+  }
+  .grid2{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+  }
+  @media (max-width:640px){
+    .grid2{grid-template-columns:1fr;}
+    .hero h1{font-size:1.6rem;}
+    section{padding:32px 0;}
+  }
+
+  .diagram{
+    background:#fff;
+    border:1px solid var(--border);
+    border-radius:14px;
+    padding:16px;
+    margin:20px 0;
+    text-align:center;
+  }
+  .diagram svg{
+    width:100%;
+    height:auto;
+    max-width:100%;
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin:18px 0;
+    font-size:0.92rem;
+  }
+  th,td{
+    text-align:left;
+    padding:10px 12px;
+    border-bottom:1px solid var(--border);
+  }
+  th{
+    background:#eef2ff;
+    color:var(--primary-dark);
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    font-size:0.85rem;
+    text-transform:uppercase;
+    letter-spacing:0.5px;
+  }
+  tr:hover td{background:#f8fafc;}
+
+  .tag{
+    display:inline-block;
+    background:#eef2ff;
+    color:var(--primary-dark);
+    padding:3px 10px;
+    border-radius:12px;
+    font-size:0.75rem;
+    font-weight:600;
+    margin-bottom:10px;
+  }
+
+  footer{
+    text-align:center;
+    padding:36px 0 60px;
+    color:var(--sub);
+    font-size:0.85rem;
+  }
+
+  ul{padding-left:20px;margin:0 0 14px;}
+  li{margin-bottom:6px;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>The Evolution of Encryption: 2000 Years in 20 Minutes</h1>
+    <h3>From Caesar Cipher to Modern Internet Security</h3>
+    <div class="meta">
+      <span>🔐 Cybersecurity Basics</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- INTRO -->
+<section id="intro">
+  <div class="eyebrow">Introduction</div>
+  <h2>Why Secrets Have Always Needed Protecting</h2>
+  <p>Before the invention of computers, there were times when people were faced with concealing messages. One of the problems they faced is how to send a message that can be read by only the person receiving it.</p>
+  <p>This is the tale of cryptography. It is a technique of transforming data into meaningless form against prying eyes, except the intended receiver. Through a span of two thousand years, cryptography has evolved from a mere technique of shifting letters in order to confuse the enemies to highly complex mathematics used for protecting your banking details online. </p>
+  <p>By the end of this blog, you will know the workings of the major forms of encryption, the reasons for their creation and their applications in the world today.</p>
+ </section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="eyebrow">Evolution Timeline</div>
+  <h2>A Quick Trip Through Encryption History</h2>
+  <p>Before diving into details, here is the big picture. Each breakthrough solved a weakness in the one before it.</p>
+
+  <div class="diagram">
+    <svg viewBox="0 0 860 220" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="110" x2="820" y2="110" stroke="#cbd5e1" stroke-width="3"/>
+      <!-- nodes -->
+      <g font-family="Inter, sans-serif" font-size="12" fill="#222">
+        <!-- Caesar -->
+        <circle cx="80" cy="110" r="8" fill="#2563EB"/>
+        <text x="80" y="80" text-anchor="middle" font-weight="600">50 BC</text>
+        <text x="80" y="140" text-anchor="middle">Caesar Cipher</text>
+        <!-- Vigenere -->
+        <circle cx="230" cy="110" r="8" fill="#2563EB"/>
+        <text x="230" y="80" text-anchor="middle" font-weight="600">1553</text>
+        <text x="230" y="140" text-anchor="middle">Vigenère</text>
+        <!-- Enigma -->
+        <circle cx="380" cy="110" r="8" fill="#2563EB"/>
+        <text x="380" y="80" text-anchor="middle" font-weight="600">1918</text>
+        <text x="380" y="140" text-anchor="middle">Enigma</text>
+        <!-- DES -->
+        <circle cx="500" cy="110" r="8" fill="#2563EB"/>
+        <text x="500" y="80" text-anchor="middle" font-weight="600">1977</text>
+        <text x="500" y="140" text-anchor="middle">DES</text>
+        <!-- RSA -->
+        <circle cx="600" cy="110" r="8" fill="#2563EB"/>
+        <text x="600" y="80" text-anchor="middle" font-weight="600">1977</text>
+        <text x="600" y="140" text-anchor="middle">RSA</text>
+        <!-- AES -->
+        <circle cx="700" cy="110" r="8" fill="#2563EB"/>
+        <text x="700" y="80" text-anchor="middle" font-weight="600">2001</text>
+        <text x="700" y="140" text-anchor="middle">AES</text>
+        <!-- ECC -->
+        <circle cx="800" cy="110" r="8" fill="#2563EB"/>
+        <text x="800" y="80" text-anchor="middle" font-weight="600">2000s</text>
+        <text x="800" y="140" text-anchor="middle">ECC</text>
+      </g>
+    </svg>
+  </div>
+
+  <table>
+    <thead><tr><th>Year</th><th>Algorithm</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td>~50 BC</td><td>Caesar Cipher</td><td>Hide military messages by shifting letters</td></tr>
+      <tr><td>1553</td><td>Vigenère Cipher</td><td>Use multiple shifting patterns to resist guessing</td></tr>
+      <tr><td>1918</td><td>Enigma Machine</td><td>Mechanically scramble messages for military use</td></tr>
+      <tr><td>1977</td><td>DES</td><td>First widely used digital encryption standard</td></tr>
+      <tr><td>1977</td><td>RSA</td><td>Allow secure communication without sharing a secret key first</td></tr>
+      <tr><td>2001</td><td>AES</td><td>Replace DES with a stronger, faster standard</td></tr>
+      <tr><td>2000s</td><td>ECC</td><td>Provide strong security with smaller keys for mobile devices</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- CAESAR -->
+<section id="caesar">
+  <span class="tag">Ancient Cryptography</span>
+  <h2>The Caesar Cipher</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Named after Julius Caesar, this cipher was reportedly used to send secret orders to his army around 50 BC.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Roman commanders needed a fast way to protect messages from being read if a messenger was captured.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>Every letter in the message is shifted a fixed number of places in the alphabet. Shift by 3, and A becomes D, B becomes E, and so on.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 140" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="14">
+        <text x="20" y="40" fill="#475569">Plain:</text>
+        <rect x="90" y="15" width="40" height="34" rx="6" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="110" y="38" text-anchor="middle" fill="#222">H</text>
+        <rect x="140" y="15" width="40" height="34" rx="6" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="160" y="38" text-anchor="middle" fill="#222">I</text>
+        <path d="M110 55 L110 85" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow1)"/>
+        <path d="M160 55 L160 85" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow1)"/>
+        <text x="220" y="70" fill="#475569">shift +3</text>
+        <text x="20" y="112" fill="#475569">Cipher:</text>
+        <rect x="90" y="88" width="40" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="110" y="111" text-anchor="middle" fill="#222">K</text>
+        <rect x="140" y="88" width="40" height="34" rx="6" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="160" y="111" text-anchor="middle" fill="#222">L</text>
+      </g>
+      <defs>
+        <marker id="arrow1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  It was simple and quick, yet it only has 25 possible shifts making it easy to break it by hand in a matter of minutes. It is being utilized only for teaching the cryptography basics now.</section>
+
+<!-- VIGENERE -->
+<section id="vigenere">
+  <span class="tag">Ancient Cryptography</span>
+  <h2>The Vigenère Cipher</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Published in 1553 by Giovan Battista Bellaso and later credited to Blaise de Vigenère, this cipher was considered unbreakable for nearly 300 years.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>The Caesar cipher was too easy to break. A stronger method was needed that did not rely on a single, predictable shift.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>Rather than using a single keyword cipher, this method applies a different keyword cipher to each letter in the message. Each letter is treated as though it possesses its own keyword, which varies according to the approach.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <text x="20" y="30" fill="#475569">Message:</text>
+        <text x="150" y="30">H  E  L  L  O</text>
+        <text x="20" y="60" fill="#475569">Key:</text>
+        <text x="150" y="60">K  E  Y  K  E</text>
+        <line x1="20" y1="75" x2="400" y2="75" stroke="#cbd5e1"/>
+        <text x="20" y="100" fill="#1d4ed8" font-weight="600">Result:</text>
+        <text x="150" y="100" fill="#1d4ed8" font-weight="600">R  I  J  V  S</text>
+      </g>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>Much harder to crack than Caesar because the same letter can encrypt differently each time. Its weakness is that short or repeated keywords create patterns that skilled codebreakers can eventually find. It is now historical, used mainly in cryptography education.</p>
+</section>
+
+<!-- ENIGMA -->
+<section id="enigma">
+  <span class="tag">Mechanical Era</span>
+  <h2>The Enigma Machine</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Invented in 1918 and used heavily by Germany during World War II, Enigma was a machine, not a hand cipher.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Military communication needed encryption that changed constantly and could not be solved by hand, even with time and effort.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>Typing a letter sent an electrical signal through a set of rotating wheels called rotors. Each rotor scrambled the letter differently, and the rotors turned after every keystroke, so the same letter rarely encrypted the same way twice.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 150" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <rect x="40" y="50" width="60" height="50" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="70" y="80" text-anchor="middle">Key: A</text>
+        <path d="M100 75 L160 75" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow2)"/>
+        <circle cx="210" cy="75" r="35" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="210" y="80" text-anchor="middle">Rotor 1</text>
+        <path d="M245 75 L305 75" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow2)"/>
+        <circle cx="355" cy="75" r="35" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="355" y="80" text-anchor="middle">Rotor 2</text>
+        <path d="M390 75 L450 75" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow2)"/>
+        <circle cx="500" cy="75" r="35" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="500" y="80" text-anchor="middle">Rotor 3</text>
+        <path d="M535 75 L595 75" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow2)"/>
+        <rect x="595" y="50" width="60" height="50" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="625" y="80" text-anchor="middle">Out: T</text>
+      </g>
+      <defs>
+        <marker id="arrow2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>Enigma produced billions of possible settings, making it extremely tough to crack. Allied codebreakers, including Alan Turing's team, eventually broke it using early computing machines and operator mistakes. It is no longer used but is remembered as a turning point in cryptography and computing history.</p>
+</section>
+
+<!-- DES -->
+<section id="des">
+  <span class="tag">Digital Era</span>
+  <h2>DES (Data Encryption Standard)</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Developed by IBM and adopted by the US government in 1977, DES was the first major standard for encrypting digital data.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Computers were becoming common, and businesses and governments needed a shared, standardized way to encrypt digital information.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>DES breaks data into 64-bit blocks and scrambles each block through 16 rounds of substitution and rearrangement, using a 56-bit secret key shared by both sender and receiver.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <rect x="20" y="45" width="100" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="70" y="70" text-anchor="middle">Data Block</text>
+        <path d="M120 65 L180 65" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow3)"/>
+        <rect x="180" y="45" width="120" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="240" y="70" text-anchor="middle">16 Rounds</text>
+        <path d="M300 65 L360 65" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow3)"/>
+        <rect x="360" y="45" width="100" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="410" y="70" text-anchor="middle">Encrypted</text>
+        <path d="M240 20 L240 45" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow3)"/>
+        <text x="240" y="15" text-anchor="middle" fill="#475569">56-bit Key</text>
+      </g>
+      <defs>
+        <marker id="arrow3" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>In this time, DES was a fast and dependable encryption method but it now is outdated. The increase in computing speeds rendered DES’s 56-bit keys inefficient because the encrypted data could be cracked in just a couple of hours.</p>
+</section>
+
+<!-- AES -->
+<section id="aes">
+  <span class="tag">Digital Era</span>
+  <h2>AES (Advanced Encryption Standard)</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Selected by the US government in 2001 after a public competition, AES replaced DES as the global encryption standard.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>DES was no longer safe enough, and the world needed a faster, stronger algorithm suited for modern computers.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>If you shuffle a deck of cards several times, you will have a shuffled deck each time. It becomes hard to guess the exact order of cards after each shuffle. In a similar way, AES performs repeated substitutions and rearrangements of data in different rounds with the use of a key of 128, 192, or 256 bits. </p>
+     <svg viewBox="0 0 700 120" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <rect x="20" y="40" width="90" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="65" y="65" text-anchor="middle">Data</text>
+        <path d="M110 60 L160 60" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow4)"/>
+        <rect x="160" y="40" width="90" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="205" y="65" text-anchor="middle">Substitute</text>
+        <path d="M250 60 L300 60" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow4)"/>
+        <rect x="300" y="40" width="90" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="345" y="65" text-anchor="middle">Shift Rows</text>
+        <path d="M390 60 L440 60" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow4)"/>
+        <rect x="440" y="40" width="90" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="485" y="65" text-anchor="middle">Mix Columns</text>
+        <path d="M530 60 L580 60" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow4)"/>
+        <rect x="580" y="40" width="100" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="630" y="65" text-anchor="middle">Encrypted</text>
+      </g>
+      <defs>
+        <marker id="arrow4" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>AES is fast, strong, and has withstood over two decades of attempts to break it. Its main limitation is that both parties must safely share the same secret key beforehand. AES protects Wi-Fi, disk encryption, messaging apps, and much of the internet's stored data today.</p>
+</section>
+
+<!-- RSA -->
+<section id="rsa">
+  <span class="tag">Public Key Era</span>
+  <h2>RSA Encryption</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Created in 1977 by Rivest, Shamir, and Adleman, RSA introduced the idea of "public key" encryption to the world.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Sharing a secret key safely over long distances was risky. RSA solved this by removing the need to share a secret key at all.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>There are two types of keys: a public key which can be publicly seen and which is accessible to everyone; and second is private key which only belongs to the owner and which can be accessed by only him/her. Once data is locked with the help of public key, it can be unlocked with the help of private key only, just like a box wherein anyone can deposit letters but only the owner of the box has the access to it.</p>
+   <div class="diagram">
+    <svg viewBox="0 0 700 140" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <rect x="30" y="50" width="100" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="80" y="75" text-anchor="middle">Message</text>
+        <path d="M130 70 L210 70" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow5)"/>
+        <text x="170" y="55" text-anchor="middle" fill="#475569" font-size="12">Public Key</text>
+        <rect x="210" y="50" width="120" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="270" y="75" text-anchor="middle">Locked Box</text>
+        <path d="M330 70 L410 70" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow5)"/>
+        <text x="370" y="55" text-anchor="middle" fill="#475569" font-size="12">Private Key</text>
+        <rect x="410" y="50" width="100" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="460" y="75" text-anchor="middle">Message</text>
+      </g>
+      <defs>
+        <marker id="arrow5" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>In the process of using RSA, the step of transfer of shared keys has been removed, which is a good thing but RSA is usually much slower than AES, leaving RSA to be used only for the transmission of a small key, like for AES computation.</p>
+</section>
+
+<!-- DIFFIE-HELLMAN -->
+<section id="dh">
+  <span class="tag">Public Key Era</span>
+  <h2>Diffie-Hellman Key Exchange</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Published in 1976 by Whitfield Diffie and Martin Hellman, this was the breakthrough that made public key cryptography possible.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Two people who had never met needed a way to agree on a shared secret key over a public, watched channel.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>Picture mixing paint. Both people start with a shared public color, add their own secret color, and swap results. Each then mixes in their own secret again, arriving at the same final color, which an eavesdropper cannot easily reverse-engineer.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 150" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <circle cx="90" cy="50" r="30" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="90" y="55" text-anchor="middle">Alice</text>
+        <circle cx="600" cy="50" r="30" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="600" y="55" text-anchor="middle">Bob</text>
+        <path d="M120 50 L570 50" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,5"/>
+        <text x="345" y="40" text-anchor="middle" fill="#475569" font-size="12">Public Channel</text>
+        <rect x="270" y="90" width="160" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="350" y="115" text-anchor="middle">Shared Secret Key</text>
+        <path d="M110 75 L300 95" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow6)"/>
+        <path d="M580 75 L400 95" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow6)"/>
+      </g>
+      <defs>
+        <marker id="arrow6" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>Diffie-Hellman lets two strangers agree on a secret without ever sending the secret itself. On its own it does not verify identity, so it is often combined with digital signatures. It remains the foundation of secure connections like HTTPS and VPNs.</p>
+</section>
+
+<!-- ECC -->
+<section id="ecc">
+  <span class="tag">Modern Public Key</span>
+  <h2>Elliptic Curve Cryptography (ECC)</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Introduced in the mid-1980s and widely adopted from the 2000s onward, ECC offers RSA-level security using far smaller keys.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Mobile phones and small devices needed strong encryption without the heavy processing power RSA demands.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>ECC uses the mathematics of points on a curved line rather than large prime numbers. Bouncing between points on this curve creates a problem that is extremely hard to reverse, even with a much shorter key.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <rect x="60" y="30" width="220" height="70" rx="10" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="170" y="55" text-anchor="middle" font-weight="600">RSA</text>
+        <text x="170" y="78" text-anchor="middle" font-size="12">3072-bit key</text>
+        <rect x="420" y="45" width="120" height="40" rx="10" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="480" y="65" text-anchor="middle" font-weight="600">ECC</text>
+        <text x="480" y="80" text-anchor="middle" font-size="11">256-bit key</text>
+        <text x="600" y="65" text-anchor="middle" fill="#475569" font-size="12">Same Security</text>
+      </g>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>Smaller keys mean faster performance and less battery drain, ideal for phones, smart cards, and IoT devices. It is mathematically more complex to implement correctly. ECC now secures modern browsers, cryptocurrencies, and messaging apps like Signal.</p>
+</section>
+
+<!-- DIGITAL SIGNATURES -->
+<section id="signatures">
+  <span class="tag">Trust &amp; Verification</span>
+  <h2>Digital Signatures</h2>
+  <h3 class="sub">Short History</h3>
+  <p>Built on public key ideas from the late 1970s, digital signatures became practical once RSA and similar systems matured.</p>
+  <h3 class="sub">Why It Was Invented</h3>
+  <p>Encryption hides messages, but it does not prove who sent them. Digital signatures solve the problem of trust and authenticity.</p>
+  <h3 class="sub">How It Works</h3>
+  <p>The person sending the message will employ their private key for the purpose of affixing their "signature" to their message so as to generate a unique mark. The message recipient or anyone else may authenticate the signature, effectively verifying that the message actually came from the sender.</p>
+  <div class="diagram">
+    <svg viewBox="0 0 700 130" xmlns="http://www.w3.org/2000/svg">
+      <g font-family="Inter, sans-serif" font-size="13" fill="#222">
+        <rect x="20" y="45" width="110" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="75" y="70" text-anchor="middle">Document</text>
+        <path d="M130 65 L190 65" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow7)"/>
+        <text x="160" y="50" text-anchor="middle" fill="#475569" font-size="11">Private Key</text>
+        <rect x="190" y="45" width="110" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="245" y="70" text-anchor="middle">Signed</text>
+        <path d="M300 65 L360 65" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow7)"/>
+        <rect x="360" y="45" width="120" height="40" rx="8" fill="#dbeafe" stroke="#1d4ed8"/>
+        <text x="420" y="70" text-anchor="middle">Verify (Public Key)</text>
+        <path d="M480 65 L540 65" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow7)"/>
+        <rect x="540" y="45" width="120" height="40" rx="8" fill="#eef2ff" stroke="#2563EB"/>
+        <text x="600" y="70" text-anchor="middle">✔ Trusted</text>
+      </g>
+      <defs>
+        <marker id="arrow7" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2563EB"/>
+        </marker>
+      </defs>
+    </svg>
+  </div>
+  <h3 class="sub">Advantages &amp; Limitations</h3>
+  <p>While digital signatures provide evidence of who generated the document and indicate that it has not been altered, these signatures only work when the private key has not been compromised. Once a private key is stolen, digital signatures using this key are not worth anything anymore. This technology is being used in different types of software updates, electronic contracts, and secure communications.</p>
+</section>
+
+<!-- MODERN APPLICATIONS -->
+<section id="modern">
+  <div class="eyebrow">Modern Applications</div>
+  <h2>Where All This Encryption Lives Today</h2>
+  <p>These algorithms rarely work alone. Most modern systems combine several of them, using each for what it does best — RSA or ECC to exchange a key safely, and AES to encrypt the actual data quickly.</p>
+  <table>
+    <thead><tr><th>Application</th><th>Encryption Used</th></tr></thead>
+    <tbody>
+      <tr><td>HTTPS Websites</td><td>RSA / ECC + AES</td></tr>
+      <tr><td>Wi-Fi Networks</td><td>AES</td></tr>
+      <tr><td>Messaging Apps</td><td>ECC + AES</td></tr>
+      <tr><td>Online Banking</td><td>RSA / ECC + AES</td></tr>
+      <tr><td>Cryptocurrency</td><td>ECC + Digital Signatures</td></tr>
+      <tr><td>Software Updates</td><td>Digital Signatures</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- FUTURE -->
+<section id="future">
+  <div class="eyebrow">Looking Ahead</div>
+  <h2>The Future of Encryption</h2>
+  <p>Quantum computers- the newest problem to deal with. Quantum computers are capable of being able to solve the problems on which RSA and ECC depends at a much quicker rate than the computers we have today and, thereby, be able to break the protection that these systems provide.</p>
+  <p>This caused the researchers to come up with "post-quantum cryptography". Post-quantum cryptography consists of various algorithms that are capable of withstanding quantum attacks. Many countries as well as companies from the high-tech sector are already starting using these standards.</p>
+</section>
+
+<!-- CONCLUSION -->
+<section id="conclusion">
+  <div class="eyebrow">Conclusion</div>
+  <h2>Two Thousand Years, One Simple Goal</h2>
+  <p>The goal of encryption has never changed, from Caesar shifting letters in battle to AES protecting online shopping and ECC making your phone safe from prying eyes and unauthorized access.</p>
+  <p>At every stage, each solution from this list was developed to solve a particular problem related to encryption. As technology continues to improve, new solutions will emerge based on lessons learned from their predecessors.</p>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section id="comparison">
+  <div class="eyebrow">Final Comparison</div>
+  <h2>Algorithms at a Glance</h2>
+  <table>
+    <thead><tr><th>Algorithm</th><th>Type</th><th>Security</th><th>Used Today</th></tr></thead>
+    <tbody>
+      <tr><td>Caesar Cipher</td><td>Substitution</td><td>Very Weak</td><td>No</td></tr>
+      <tr><td>Vigenère Cipher</td><td>Polyalphabetic</td><td>Weak</td><td>No</td></tr>
+      <tr><td>Enigma</td><td>Mechanical Rotor</td><td>Weak (by today's standards)</td><td>No</td></tr>
+      <tr><td>DES</td><td>Symmetric</td><td>Weak</td><td>No</td></tr>
+      <tr><td>AES</td><td>Symmetric</td><td>Very Strong</td><td>Yes</td></tr>
+      <tr><td>RSA</td><td>Asymmetric</td><td>Strong</td><td>Yes</td></tr>
+      <tr><td>Diffie-Hellman</td><td>Key Exchange</td><td>Strong</td><td>Yes</td></tr>
+      <tr><td>ECC</td><td>Asymmetric</td><td>Very Strong</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- REFERENCES -->
+<section id="references">
+  <div class="eyebrow">References</div>
+  <h2>Further Reading</h2>
+  <ul>
+    <li>National Institute of Standards and Technology (NIST) — Cryptographic Standards and Guidelines</li>
+    <li>NIST — Advanced Encryption Standard (FIPS 197)</li>
+    <li>NIST — Post-Quantum Cryptography Project</li>
+    <li>Original research papers: Diffie &amp; Hellman (1976), Rivest, Shamir &amp; Adleman (1977)</li>
+  </ul>
+</section>
+
+</main>
+
+</body>
+</html>
