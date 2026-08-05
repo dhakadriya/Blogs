@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)file:///C:/Users/riyad/Downloads/longevity%20(1).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Security Beyond Human Lifetimes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Security Beyond Human Lifetimes_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --blue-900:#0b3d78;
+    --blue-700:#155ea8;
+    --blue-500:#2b7fd6;
+    --grey-50:#f7f8fa;
+    --grey-100:#eef1f5;
+    --grey-200:#e3e7ee;
+    --grey-600:#5b6473;
+    --text-900:#1c232f;
+    --white:#ffffff;
+    --radius:14px;
+    --shadow:0 4px 18px rgba(20,40,70,0.08);
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    background:var(--white);
+    color:var(--text-900);
+    font-family:'Inter', sans-serif;
+    line-height:1.7;
+    font-size:16px;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Poppins', sans-serif;
+    color:var(--blue-900);
+    line-height:1.3;
+    margin-top:0;
+  }
+
+  .wrap{max-width:900px; margin:0 auto; padding:0 20px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:linear-gradient(180deg, var(--grey-50) 0%, var(--white) 100%);
+    padding:56px 0 40px 0;
+    border-bottom:1px solid var(--grey-200);
+  }
+
+  .hero-grid{display:flex; gap:36px; align-items:center; flex-wrap:wrap;}
+  .hero-text{flex:1 1 320px;}
+  .hero-illustration{flex:1 1 260px; max-width:320px; margin:0 auto;}
+
+  .eyebrow{
+    display:inline-block;
+    background:#e8f1fc;
+    color:var(--blue-700);
+    font-size:13px;
+    font-weight:600;
+    padding:6px 12px;
+    border-radius:20px;
+    margin-bottom:14px;
+    letter-spacing:0.3px;
+  }
+
+  .hero h1{font-size:33px; margin-bottom:12px;}
+  .hero .subtitle{font-size:18px; color:var(--grey-600); margin-bottom:20px;}
+
+  .central-question{
+    background:var(--grey-100);
+    border-left:4px solid var(--blue-500);
+    border-radius:10px;
+    padding:16px 20px;
+    margin-bottom:20px;
+    font-size:16.5px;
+    font-weight:600;
+    color:var(--blue-900);
+  }
+
+  .meta-row{display:flex; align-items:center; gap:14px; font-size:14px; color:var(--grey-600);}
+
+  .avatar{
+    width:36px; height:36px; border-radius:50%;
+    background:var(--blue-500); color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:600; font-family:'Poppins',sans-serif; font-size:14px;
+  }
+
+  .dot{width:4px; height:4px; background:var(--grey-600); border-radius:50%; display:inline-block;}
+
+  /* ---------- SECTIONS ---------- */
+  section.content{padding:44px 0;}
+
+  section.content h2{
+    font-size:26px;
+    margin-bottom:16px;
+    padding-bottom:10px;
+    border-bottom:2px solid var(--grey-200);
+  }
+
+  section.content h3{font-size:19px; margin:24px 0 10px 0; color:var(--blue-700);}
+
+  p{margin:0 0 16px 0; color:#333c48;}
+  ul, ol{margin:0 0 18px 0; padding-left:22px; color:#333c48;}
+  li{margin-bottom:8px;}
+
+  .card{
+    background:var(--grey-50);
+    border:1px solid var(--grey-200);
+    border-radius:var(--radius);
+    padding:24px 26px;
+    box-shadow:var(--shadow);
+    margin:24px 0;
+  }
+
+  .scenario-card{
+    background:var(--grey-100);
+    border-left:4px solid var(--blue-500);
+    border-radius:10px;
+    padding:18px 22px;
+    margin:20px 0;
+    font-style:italic;
+    color:#3a4250;
+  }
+
+  .diagram-card{
+    background:var(--white);
+    border:1px solid var(--grey-200);
+    border-radius:var(--radius);
+    padding:20px;
+    box-shadow:var(--shadow);
+    margin:22px 0;
+    text-align:center;
+  }
+
+  .diagram-card svg{max-width:100%; height:auto;}
+  .diagram-caption{font-size:13px; color:var(--grey-600); margin-top:10px;}
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin:20px 0;
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+
+  th, td{text-align:left; padding:12px 14px; font-size:14.5px; border-bottom:1px solid var(--grey-200);}
+
+  th{
+    background:var(--blue-900);
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    font-size:13.5px;
+  }
+
+  tr:nth-child(even) td{background:var(--grey-50);}
+
+  .takeaway-card{
+    background:linear-gradient(135deg, var(--blue-900), var(--blue-700));
+    color:#fff;
+    border-radius:var(--radius);
+    padding:28px 30px;
+    box-shadow:var(--shadow);
+  }
+
+  .takeaway-card h2{color:#fff; border-bottom:2px solid rgba(255,255,255,0.25);}
+  .takeaway-card ul{color:#eaf1fb;}
+  .takeaway-card li{margin-bottom:10px;}
+
+  .refs{font-size:14px; color:var(--grey-600);}
+  .refs li{margin-bottom:6px;}
+
+  footer{
+    background:var(--grey-50);
+    border-top:1px solid var(--grey-200);
+    padding:30px 0;
+    text-align:center;
+    color:var(--grey-600);
+    font-size:13.5px;
+  }
+
+  .badge-row{display:flex; gap:10px; flex-wrap:wrap; margin:10px 0 22px 0;}
+
+  .badge{
+    background:var(--grey-100);
+    color:var(--blue-700);
+    font-size:12.5px;
+    font-weight:600;
+    padding:5px 11px;
+    border-radius:16px;
+    border:1px solid var(--grey-200);
+  }
+
+  @media (max-width:640px){
+    .hero h1{font-size:25px;}
+    .hero .subtitle{font-size:16px;}
+    section.content h2{font-size:22px;}
+    .card, .diagram-card{padding:16px;}
+  }
+
+  /* ================================================================
+     PREMIUM EDITORIAL HERO BANNER — 16:9, full-bleed, split composition
+     ================================================================ */
+  :root{
+    --ph-orange:#ff6a00;
+    --ph-black:#0b0f17;
+    --ph-dark:#1a1e24;
+  }
+
+  .premium-hero{
+    position:relative;
+    width:100vw;
+    left:50%;
+    right:50%;
+    margin-left:-50vw;
+    margin-right:-50vw;
+    aspect-ratio:16/9;
+    display:flex;
+    overflow:hidden;
+    background:#fff;
+    font-family:'Inter', sans-serif;
+  }
+
+  @media (max-width:760px){
+    .premium-hero{aspect-ratio:auto; flex-direction:column; min-height:0;}
+  }
+
+  /* ---------- LEFT PANEL ---------- */
+  .ph-left{
+    position:relative;
+    width:45%;
+    background:linear-gradient(165deg,#ffffff 0%, #f6f7f9 55%, #eef0f3 100%);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:6% 5% 6% 6.5%;
+    overflow:hidden;
+    z-index:2;
+  }
+
+  @media (max-width:760px){ .ph-left{width:100%; padding:10% 7%;} }
+
+  .ph-dots{
+    position:absolute;
+    top:6%;
+    right:6%;
+    width:26%;
+    height:22%;
+    background-image:radial-gradient(circle, #c9cfd8 1.4px, transparent 1.6px);
+    background-size:16px 16px;
+    opacity:0.8;
+    mask-image:radial-gradient(circle, #000 40%, transparent 80%);
+  }
+
+  .ph-waves{position:absolute; left:0; bottom:0; width:100%; height:46%; z-index:0;}
+
+  .ph-accent-line{
+    width:46px;
+    height:4px;
+    background:var(--ph-orange);
+    border-radius:3px;
+    margin-bottom:22px;
+  }
+
+  .ph-eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:#fff;
+    border:1px solid #e3e7ee;
+    color:#5b6473;
+    font-size:clamp(10px, 0.78vw, 13px);
+    font-weight:600;
+    letter-spacing:1px;
+    padding:7px 14px;
+    border-radius:20px;
+    margin-bottom:22px;
+    width:fit-content;
+    box-shadow:0 2px 10px rgba(20,25,30,0.05);
+  }
+
+  .ph-eyebrow .ph-dot-live{
+    width:7px; height:7px; border-radius:50%;
+    background:var(--ph-orange);
+    box-shadow:0 0 0 3px rgba(255,106,0,0.18);
+  }
+
+  .ph-headline{
+    font-family:'Poppins', sans-serif;
+    font-weight:700;
+    color:var(--ph-black);
+    font-size:clamp(26px, 3.35vw, 66px);
+    line-height:1.12;
+    letter-spacing:-0.5px;
+    margin:0 0 20px 0;
+    position:relative;
+    z-index:1;
+  }
+
+  .ph-headline .hl{color:var(--ph-orange);}
+
+  .ph-subtitle{
+    font-size:clamp(13px, 1.05vw, 20px);
+    color:#4a525e;
+    font-weight:400;
+    line-height:1.55;
+    max-width:92%;
+    margin:0 0 30px 0;
+    position:relative;
+    z-index:1;
+  }
+
+  .ph-meta{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    font-size:clamp(10px, 0.75vw, 13px);
+    color:#6b7280;
+    position:relative;
+    z-index:1;
+  }
+
+  .ph-meta-sep{width:4px; height:4px; border-radius:50%; background:#c9cfd8;}
+
+  /* ---------- RIGHT PANEL ---------- */
+  .ph-right{
+    position:relative;
+    width:55%;
+    background:linear-gradient(150deg, var(--ph-black) 0%, #10141b 45%, var(--ph-dark) 100%);
+    overflow:hidden;
+    z-index:1;
+  }
+
+  @media (max-width:760px){ .ph-right{width:100%; aspect-ratio:16/11;} }
+
+  .ph-glow{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(60px);
+    opacity:0.55;
+    pointer-events:none;
+  }
+  .ph-glow-1{width:38%; height:38%; top:6%; left:22%; background:radial-gradient(circle, rgba(255,106,0,0.55), transparent 70%);}
+  .ph-glow-2{width:30%; height:30%; bottom:8%; right:10%; background:radial-gradient(circle, rgba(255,106,0,0.35), transparent 70%);}
+
+  .ph-ribbon-svg, .ph-connector-svg, .ph-illustration-svg{
+    position:absolute;
+    top:0; left:0;
+    width:100%;
+    height:100%;
+  }
+
+  .ph-glass-card{
+    position:absolute;
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.14);
+    border-radius:12px;
+    backdrop-filter:blur(16px);
+    -webkit-backdrop-filter:blur(16px);
+    padding:3% 3.2%;
+    width:24%;
+    box-shadow:0 8px 26px rgba(0,0,0,0.35);
+    z-index:3;
+  }
+
+  .ph-glass-card .ph-card-icon{
+    width:clamp(16px, 1.9vw, 26px);
+    height:clamp(16px, 1.9vw, 26px);
+    margin-bottom:8%;
+  }
+
+  .ph-glass-card h4{
+    font-family:'Poppins', sans-serif;
+    color:#fff;
+    font-size:clamp(9px, 0.88vw, 15px);
+    font-weight:600;
+    margin:0 0 6% 0;
+    line-height:1.3;
+  }
+
+  .ph-glass-card p{
+    font-family:'Inter', sans-serif;
+    color:rgba(255,255,255,0.62);
+    font-size:clamp(7.5px, 0.68vw, 11.5px);
+    line-height:1.45;
+    margin:0;
+  }
+
+  .ph-card-1{top:8%; left:4%;}
+  .ph-card-2{top:8%; right:5%;}
+  .ph-card-3{bottom:9%; left:4%;}
+  .ph-card-4{bottom:9%; right:5%;}
+
+  @media (max-width:760px){
+    .ph-glass-card{width:40%; padding:3% 3%;}
+    .ph-glass-card p{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= PREMIUM EDITORIAL HERO BANNER (16:9) ================= -->
+<header class="premium-hero">
+
+  <!-- ---------- LEFT: editorial typography panel ---------- -->
+  <div class="ph-left">
+    <div class="ph-dots"></div>
+
+    <svg class="ph-waves" viewBox="0 0 900 500" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,320 C180,260 300,380 480,330 C660,280 760,360 900,300 L900,500 L0,500 Z" fill="#eef0f3"></path>
+      <path d="M0,380 C200,340 320,430 520,390 C700,355 800,410 900,370 L900,500 L0,500 Z" fill="#e6e9ee"></path>
+      <path d="M0,430 C220,410 360,470 560,440 C720,415 820,455 900,430 L900,500 L0,500 Z" fill="#dee2e8"></path>
+    </svg>
+
+    <span class="ph-eyebrow"><span class="ph-dot-live"></span> LONG-TERM SECURITY</span>
+    <div class="ph-accent-line"></div>
+
+    <h1 class="ph-headline">SECURITY BEYOND<br><span class="hl">HUMAN LIFETIMES</span></h1>
+
+    <p class="ph-subtitle">Designing secure digital systems that can outlive their creators — engineering trust that survives generations, not just careers.</p>
+
+    <div class="ph-meta">
+      <span>FoxFoster Security Team</span>
+      <span class="ph-meta-sep"></span>
+      <span>5 min read</span>
+      <span class="ph-meta-sep"></span>
+      <span>Long-Term Systems</span>
+    </div>
+  </div>
+
+  <!-- ---------- RIGHT: dark technical visualization panel ---------- -->
+  <div class="ph-right">
+    <div class="ph-glow ph-glow-1"></div>
+    <div class="ph-glow ph-glow-2"></div>
+
+    <!-- glowing orange ribbon flowing across the composition -->
+    <svg class="ph-ribbon-svg" viewBox="0 0 1056 1080" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <lineargradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ff6a00" stop-opacity="0"></stop>
+          <stop offset="45%" stop-color="#ff6a00" stop-opacity="0.85"></stop>
+          <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"></stop>
+        </lineargradient>
+        <filter id="ribbonBlur" x="-50%" y="-50%" width="200%" height="200%">
+          <fegaussianblur stdDeviation="7"></fegaussianblur>
+        </filter>
+      </defs>
+      <path d="M-100,850 C220,760 380,980 620,830 C860,690 950,560 1180,420" stroke="url(#ribbonGrad)" stroke-width="3" fill="none" filter="url(#ribbonBlur)"></path>
+      <path d="M-100,850 C220,760 380,980 620,830 C860,690 950,560 1180,420" stroke="url(#ribbonGrad)" stroke-width="1.4" fill="none" opacity="0.9"></path>
+    </svg>
+
+    <!-- thin connector lines from cards toward the central illustration -->
+    <svg class="ph-connector-svg" viewBox="0 0 100 100" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <g stroke="#ff6a00" stroke-width="0.25" opacity="0.55" fill="none">
+        <path d="M22,20 Q38,32 49,49"></path>
+        <path d="M78,20 Q62,32 51,49"></path>
+        <path d="M22,80 Q38,66 49,51"></path>
+        <path d="M78,80 Q62,66 51,51"></path>
+      </g>
+      <g fill="#ff6a00" opacity="0.9">
+        <circle cx="22" cy="20" r="0.5"></circle>
+        <circle cx="78" cy="20" r="0.5"></circle>
+        <circle cx="22" cy="80" r="0.5"></circle>
+        <circle cx="78" cy="80" r="0.5"></circle>
+      </g>
+    </svg>
+
+    <!-- central technical illustration: a security core engineered to outlast decades of orbiting time -->
+    <svg class="ph-illustration-svg" viewBox="0 0 1056 1080" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialgradient id="coreGrad" cx="50%" cy="45%" r="60%">
+          <stop offset="0%" stop-color="#2a2f38"></stop>
+          <stop offset="100%" stop-color="#12161d"></stop>
+        </radialgradient>
+        <lineargradient id="edgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ff6a00"></stop>
+          <stop offset="100%" stop-color="#ff9248"></stop>
+        </lineargradient>
+        <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+          <fegaussianblur stdDeviation="6" result="b"></fegaussianblur>
+          <femerge>
+            <femergenode in="b"></femergenode>
+            <femergenode in="SourceGraphic"></femergenode>
+          </femerge>
+        </filter>
+      </defs>
+
+      <!-- decade orbit ring -->
+      <circle cx="528" cy="540" r="230" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-dasharray="2 10"></circle>
+      <circle cx="528" cy="540" r="230" fill="none" stroke="url(#edgeGrad)" stroke-width="1.5" stroke-dasharray="4 500" filter="url(#softGlow)"></circle>
+
+      <!-- decade tick labels -->
+      <g font-family="Inter" font-size="13" fill="rgba(255,255,255,0.55)">
+        <text x="528" y="302" text-anchor="middle">+10Y</text>
+        <text x="758" y="470" text-anchor="middle">+40Y</text>
+        <text x="680" y="770" text-anchor="middle">+70Y</text>
+        <text x="370" y="770" text-anchor="middle">+90Y</text>
+        <text x="300" y="470" text-anchor="middle">+100Y</text>
+      </g>
+
+      <!-- orbiting satellite node -->
+      <g transform="translate(758,470)" filter="url(#softGlow)">
+        <circle r="7" fill="#ff6a00"></circle>
+        <rect x="-16" y="-3" width="10" height="6" fill="none" stroke="#ff6a00" stroke-width="1.3"></rect>
+        <rect x="6" y="-3" width="10" height="6" fill="none" stroke="#ff6a00" stroke-width="1.3"></rect>
+      </g>
+
+      <!-- hexagonal security core -->
+      <polygon points="528,400 636,462 636,586 528,648 420,586 420,462" fill="url(#coreGrad)" stroke="url(#edgeGrad)" stroke-width="2.5"></polygon>
+      <polygon points="528,438 598,478 598,558 528,598 458,558 458,478" fill="none" stroke="rgba(255,106,0,0.4)" stroke-width="1"></polygon>
+
+      <!-- padlock, representing persistent security at the core -->
+      <g transform="translate(528,522)" filter="url(#softGlow)">
+        <rect x="-26" y="-4" width="52" height="42" rx="8" fill="none" stroke="#ff6a00" stroke-width="3"></rect>
+        <path d="M-16,-4 v-14 a16,16 0 0 1 32,0 v14" fill="none" stroke="#ff6a00" stroke-width="3"></path>
+        <circle cx="0" cy="16" r="4.5" fill="#ff6a00"></circle>
+        <rect x="-2" y="16" width="4" height="12" fill="#ff6a00"></rect>
+      </g>
+
+      <!-- circuit traces radiating from the core -->
+      <g stroke="rgba(255,255,255,0.18)" stroke-width="1.4" fill="none">
+        <path d="M420,462 h-70 v-40"></path>
+        <path d="M420,586 h-70 v40"></path>
+        <path d="M636,462 h70 v-40"></path>
+        <path d="M636,586 h70 v40"></path>
+      </g>
+      <g fill="rgba(255,106,0,0.75)">
+        <circle cx="350" cy="422" r="3.5"></circle>
+        <circle cx="350" cy="626" r="3.5"></circle>
+        <circle cx="706" cy="422" r="3.5"></circle>
+        <circle cx="706" cy="626" r="3.5"></circle>
+      </g>
+    </svg>
+
+    <!-- floating glassmorphism information cards -->
+    <div class="ph-glass-card ph-card-1">
+      <svg class="ph-card-icon" viewBox="0 0 24 24" fill="none" stroke="#ff6a00" stroke-width="1.6"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"></path></svg>
+      <h4>Autonomous Systems</h4>
+      <p>Satellites and sensors that keep operating without active maintainers.</p>
+    </div>
+
+    <div class="ph-glass-card ph-card-2">
+      <svg class="ph-card-icon" viewBox="0 0 24 24" fill="none" stroke="#ff6a00" stroke-width="1.6"><circle cx="7" cy="15" r="4"></circle><path d="M10 12l9-9M15 3h5v5M17 5l2 2"></path></svg>
+      <h4>Cryptographic Agility</h4>
+      <p>Encryption designed to be upgraded, not just deployed once.</p>
+    </div>
+
+    <div class="ph-glass-card ph-card-3">
+      <svg class="ph-card-icon" viewBox="0 0 24 24" fill="none" stroke="#ff6a00" stroke-width="1.6"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"></path></svg>
+      <h4>Ownership Continuity</h4>
+      <p>Clear succession planning that prevents orphaned infrastructure.</p>
+    </div>
+
+    <div class="ph-glass-card ph-card-4">
+      <svg class="ph-card-icon" viewBox="0 0 24 24" fill="none" stroke="#ff6a00" stroke-width="1.6"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3.5 2"></path></svg>
+      <h4>Multi-Decade Resilience</h4>
+      <p>Engineered for generations of use, not a single product cycle.</p>
+    </div>
+  </div>
+
+</header>
+
+<div class="wrap" style="padding-top:26px;">
+  <div class="central-question">
+    Central question: Can we design digital systems that remain secure even after the people who built them are gone?
+  </div>
+</div>
+
+<main class="wrap">
+
+<!-- ================= INTRODUCTION ================= -->
+<section class="content">
+  <h2>Introduction</h2>
+  <div class="scenario-card">
+Consider a spacecraft that was launched eighty years ago, which continues to transmit information silently from its orbit even now. All those engineers who programmed this satellite have long retired from their posts. All those officials who managed the ground station from where this satellite sent its data have died out. The corporation who manufactured this satellite might even be non-existent at present. Nevertheless, the satellite continues to function autonomously with the same software program. So, who will ensure its security?
+  </div>
+  <p>
+When discussing cybersecurity, attention is normally paid to the protection of systems which are being actively utilized, manned, and maintained. However, more and more systems are being developed in such a way that they can remain in operation not just for longer than the careers of the people developing them but for years and even decades beyond their lifespan.  </p>
+  <p>
+It is, however, a question which is easy to miss but difficult to ignore: is it possible to construct a digital system that will be secure despite the departure of its creators? The following article discusses this question through several angles, including cryptography, responsibility, and resilience to catastrophes much larger than the life span of a single company.  </p>
+</section>
+
+<!-- ================= WHY SECURITY MUST OUTLIVE HUMANS ================= -->
+<section class="content">
+  <h2>Why Security Must Outlive Humans</h2>
+  <p>
+Many different types of digital infrastructure have a lifespan way beyond any one career span. Once you begin to look for them, they are all around us.
+  </p>
+  <ul>
+    <li><strong>Critical Infrastructure:</strong> The control software of power plants, water purification plants, and transport control is often used for decades after its deployment.</li>
+    <li><strong>Satellites:</strong> Satellites can operate and be in contact for many decades after launch, way beyond the initial life of the mission team that launched them.</li>
+    <li><strong>Grid Control:</strong> Control systems of the grid are frequently upgraded in-place and not swapped out, so outdated parts of software will be around for ages.</li>
+    <li><strong>Healthcare:</strong> The medical records system has to store the information about the patients reliably and securely throughout the whole lifetime of the patient and even beyond.</li>
+    <li><strong>Government Archives:</strong> The archival system of the government is supposed to operate reliably and be trusted by people for generations to come.</li>
+    <li><strong>Space Explorations:</strong> Deep space missions have to stay active and able to communicate much past the initial time period of the mission planning.</li>
+    <li><strong>Long-Term Cloud Services:</strong> There are some cloud infrastructure platforms which, in fact, become permanent critical infrastructure of whole industries.</li>
+  </ul>
+  <p>
+In all these cases, the fallacy that "somebody else will always come to save us" subtly ceases to exist. It is essential that security should keep in mind this fact right from the very beginning.
+  </p>
+</section>
+
+<!-- ================= SYSTEMS DESIGNED FOR 100 YEARS ================= -->
+<section class="content">
+  <h2>Digital Systems Designed to Operate for 100 Years</h2>
+  <p>
+Others are specifically engineered for lifetimes that can span many decades, or even centuries. The engineering challenge involved here is completely different from designing something that needs to last only a few years.
+  </p>
+  <ul>
+    <li><strong>Spacecraft:</strong> After release, no physical maintenance can take place, meaning that all choices related to software and security made at the time of release need to be sustainable forever.</li>
+    <li><strong>Research Databases:</strong> Long-lasting scientific databases like climate or genomic data should always be useable and reliable for scientists decades ahead.</li>
+    <li><strong>National Archives:</strong> Legal and historical documents need to be accessible and tamper-proof in the long run.</li>
+    <li><strong>Industrial Control Systems:</strong> Factory or utility plants are designed to last for up to thirty years, if not longer, without total overhaul.</li>
+    <li><strong>Medical Records:</strong> Healthcare databases need to be secure and access-controlled not just for the lifetime of the patient, but often even after their lifetime.</li>
+    <li><strong>Blockchain Networks:</strong> All of these are based on the assumption that one entity doesn’t control them, which is a form of longevity planning on its own.</li>
+  </ul>
+  <p>
+One of the characteristics that distinguish longevity from other risks is the fact that the decisions made when implementing the security need to work even after a long time, during which everything changes.
+  </p>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 200" xmlns="http://www.w3.org/2000/svg">
+      <line x1="40" y1="100" x2="780" y2="100" stroke="#2b7fd6" stroke-width="2"></line>
+      <circle cx="80" cy="100" r="8" fill="#0b3d78"></circle>
+      <text x="80" y="130" text-anchor="middle" font-family="Inter" font-size="12" fill="#333c48">Deployment</text>
+
+      <circle cx="260" cy="100" r="8" fill="#155ea8"></circle>
+      <text x="260" y="130" text-anchor="middle" font-family="Inter" font-size="12" fill="#333c48">Original Team Active</text>
+
+      <circle cx="440" cy="100" r="8" fill="#2b7fd6"></circle>
+      <text x="440" y="130" text-anchor="middle" font-family="Inter" font-size="12" fill="#333c48">Team Turnover</text>
+
+      <circle cx="620" cy="100" r="8" fill="#5b6473"></circle>
+      <text x="620" y="130" text-anchor="middle" font-family="Inter" font-size="12" fill="#333c48">Organization Changes</text>
+
+      <circle cx="770" cy="100" r="8" fill="#1c232f"></circle>
+      <text x="770" y="130" text-anchor="middle" font-family="Inter" font-size="12" fill="#333c48">Decades Later</text>
+
+      <text x="410" y="60" text-anchor="middle" font-family="Poppins" font-size="13" fill="#0b3d78" font-weight="600">Timeline: Deployment to Decades of Operation</text>
+      <text x="410" y="170" text-anchor="middle" font-family="Inter" font-size="11" fill="#5b6473">The system keeps running long after the conditions that produced it have changed</text>
+    </svg>
+    <p class="diagram-caption">Figure 1: Long-term infrastructure timeline</p>
+  </div>
+</section>
+
+<!-- ================= CRYPTOGRAPHY BEYOND HUMAN LIFETIMES ================= -->
+<section class="content">
+  <h2>Cryptography Beyond Human Lifetimes</h2>
+  <p>
+Encryption is seen as a long-lasting solution, but encryption is nothing more than a gamble on the future difficulty of solving a mathematical problem. This gamble can silently expire.
+  </p>
+
+  <h3>Long-Term Encryption</h3>
+  <p>
+However, data which needs to be encrypted at this point in time could require decades of confidentiality, while the algorithm that encrypts the data might not have longevity enough to provide confidentiality for that amount of time.  
+</p>
+
+  <h3>Key Rotation</h3>
+  <p>
+Periodic key replacement means that the harm from compromising any one key will be limited. For systems with long lives ahead of them, it is essential to have key rotation built into the system from the start.  
+</p>
+
+  <h3>Cryptographic Agility</h3>
+  <p>
+This is the capability to replace the existing cryptographic algorithm with a newer one without the need to alter the whole system. Systems without this capability tend to be stuck with the old cryptography just because updating it is too hard.
+  </p>
+
+  <h3>Quantum Threats</h3>
+  <p>
+Quantum computers with enough power will be capable of breaking certain kinds of encryption that are currently thought of as being secure. Data which has to remain safe for a number of years would require to be encrypted using a quantum-resistant method.
+  </p>
+
+  <h3>Future-Proof Encryption</h3>
+  <p>
+Encryption techniques are not designed for long-term security, as advancements in technology and mathematics continue to occur. It is much more sensible to develop methods that can be easily modified over time, rather than relying on finding a single algorithm that never has to be changed again.
+  </p>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 200" xmlns="http://www.w3.org/2000/svg">
+      <rect x="20" y="60" width="150" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="95" y="95" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Encrypt Data</text>
+
+      <line x1="170" y1="90" x2="215" y2="90" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c1)"></line>
+
+      <rect x="215" y="60" width="150" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="290" y="95" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Rotate Keys</text>
+
+      <line x1="365" y1="90" x2="410" y2="90" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c1)"></line>
+
+      <rect x="410" y="60" width="150" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="485" y="95" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Assess New Threats</text>
+
+      <line x1="560" y1="90" x2="605" y2="90" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c1)"></line>
+
+      <rect x="605" y="60" width="190" height="60" rx="10" fill="#0b3d78"></rect>
+      <text x="700" y="95" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff">Upgrade Algorithm</text>
+
+      <path d="M700 120 Q700 160 400 160 Q100 160 95 120" stroke="#5b6473" stroke-width="1.5" fill="none" stroke-dasharray="4 4" marker-end="url(#c1)"></path>
+      <text x="400" y="185" text-anchor="middle" font-family="Inter" font-size="11" fill="#5b6473">Cycle continues as more powerful computers and better cryptanalysis techniques emerge</text>
+
+      <defs>
+        <marker id="c1" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2b7fd6"></path>
+        </marker>
+      </defs>
+    </svg>
+    <p class="diagram-caption">Figure 2: Cryptographic lifecycle for long-lived systems</p>
+  </div>
+</section>
+
+<!-- ================= WHEN ORGANIZATIONS DISAPPEAR ================= -->
+<section class="content">
+  <h2>What Happens When Organizations Disappear?</h2>
+  <p>
+Not necessarily an attack is needed to make a system vulnerable. Some cases only require that a system be left behind.
+  </p>
+  <ul>
+    <li><strong>Expired Companies:</strong> In case a company expires, its software might continue operating without any updates from it anymore.</li>
+    <li><strong>Expiring Applications:</strong> Software applications that have expired become unsupported even as the vulnerabilities continue being discovered.</li>
+    <li><strong>Losing Encryption Keys:</strong> In case all copies of keys expire, losing them at the same time becomes fatal for encrypted content and data.</li>
+    <li><strong>Unavailable Certificate Authorities:</strong> The system loses the ability to get the needed certificates renewed by the certificate authority once it expires.</li>
+    <li><strong>Cloud Provider Shutdowns:</strong> The systems created on a basis of certain cloud providers become unsupported as soon as the provider itself expires.</li>
+    <li><strong>Digital Orphan Systems:</strong>  Such are the digital systems that keep running, but do not have anyone responsible for them anymore.</li>
+  </ul>
+  <p>
+For this reason, security ownership is as important as security architecture. A system with good security architecture and no owner will ultimately end up in a very vulnerable, uncontrolled situation.
+  </p>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 180" xmlns="http://www.w3.org/2000/svg">
+      <rect x="30" y="55" width="200" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="130" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Organization Active</text>
+
+      <line x1="230" y1="85" x2="290" y2="85" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c2)"></line>
+
+      <rect x="290" y="55" width="200" height="60" rx="10" fill="#e3e7ee" stroke="#5b6473" stroke-width="1.5"></rect>
+      <text x="390" y="82" text-anchor="middle" font-family="Inter" font-size="12" fill="#333c48" font-weight="600">Organization Dissolves</text>
+      <text x="390" y="100" text-anchor="middle" font-family="Inter" font-size="10" fill="#5b6473">or loses key staff</text>
+
+      <line x1="490" y1="85" x2="550" y2="85" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c2)"></line>
+
+      <rect x="550" y="55" width="230" height="60" rx="10" fill="#d64545" opacity="0.85"></rect>
+      <text x="665" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff" font-weight="600">Orphaned System</text>
+
+      <text x="410" y="150" text-anchor="middle" font-family="Inter" font-size="11" fill="#5b6473">No clear owner means no one is watching for new vulnerabilities or expired credentials</text>
+
+      <defs>
+        <marker id="c2" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2b7fd6"></path>
+        </marker>
+      </defs>
+    </svg>
+    <p class="diagram-caption">Figure 3: Organization to orphaned system flow</p>
+  </div>
+</section>
+
+<!-- ================= AUTONOMOUS INFRASTRUCTURE ================= -->
+<section class="content">
+  <h2>Security of Autonomous Infrastructure</h2>
+  <p>
+Many systems are now designed in such a way that they continue to operate without much need for any human intervention. This feature is very helpful but can also be very problematic where security issues are concerned.
+  </p>
+  <ul>
+    <li><strong>Satellites:</strong> They then tend to rely mostly on programmed reasoning and only occasional remote commands once they have reached orbit.</li>
+    <li><strong>IoT Deployments:</strong> Very large sensor networks and interconnected devices are typically put in place once and never checked again.</li>
+    <li><strong>Remote Sensors:</strong> Industrial sensors placed in remote areas might be left unmonitored for years at a time.</li>
+    <li><strong>AI-Controlled Systems:</strong> Automated decision-making systems can work off out-of-date assumptions indefinitely when no one is watching them.</li>
+    <li><strong>Industrial Automation:</strong> Factory processes can keep going nonstop for extended periods of time without constant monitoring by humans.</li>
+  </ul>
+  <p>
+The danger is not so much failure. Rather, it is the slow slide: minor weaknesses, expiring certifications, and out-of-date perceptions piling up unnoticed simply because no one is paying attention.
+  </p>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="410" cy="100" r="55" fill="#0b3d78"></circle>
+      <text x="410" y="95" text-anchor="middle" font-family="Poppins" font-size="12" fill="#fff" font-weight="600">Autonomous</text>
+      <text x="410" y="112" text-anchor="middle" font-family="Poppins" font-size="12" fill="#fff" font-weight="600">System</text>
+
+      <line x1="410" y1="45" x2="410" y2="15" stroke="#2b7fd6" stroke-width="2"></line>
+      <circle cx="410" cy="10" r="14" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></circle>
+      <text x="410" y="14" text-anchor="middle" font-family="Inter" font-size="9" fill="#333c48">Satellite</text>
+
+      <line x1="360" y1="130" x2="290" y2="160" stroke="#2b7fd6" stroke-width="2"></line>
+      <circle cx="270" cy="170" r="18" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></circle>
+      <text x="270" y="174" text-anchor="middle" font-family="Inter" font-size="9" fill="#333c48">IoT</text>
+
+      <line x1="460" y1="130" x2="530" y2="160" stroke="#2b7fd6" stroke-width="2"></line>
+      <circle cx="550" cy="170" r="18" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></circle>
+      <text x="550" y="174" text-anchor="middle" font-family="Inter" font-size="9" fill="#333c48">Sensor</text>
+
+      <line x1="465" y1="80" x2="540" y2="55" stroke="#2b7fd6" stroke-width="2"></line>
+      <circle cx="560" cy="45" r="18" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></circle>
+      <text x="560" y="49" text-anchor="middle" font-family="Inter" font-size="8" fill="#333c48">AI System</text>
+
+      <line x1="355" y1="80" x2="280" y2="55" stroke="#2b7fd6" stroke-width="2"></line>
+      <circle cx="260" cy="45" r="18" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></circle>
+      <text x="260" y="49" text-anchor="middle" font-family="Inter" font-size="8" fill="#333c48">Factory</text>
+    </svg>
+    <p class="diagram-caption">Figure 4: Autonomous infrastructure operating with minimal human oversight</p>
+  </div>
+</section>
+
+<!-- ================= ORPHANED AI AGENTS ================= -->
+<section class="content">
+  <h2>Orphaned AI Agents</h2>
+  <p>
+The more modern version of this issue arises with autonomous AI that keeps making decisions far beyond the point where the people who built and supervised it are gone.
+  </p>
+
+  <h3>Model Drift</h3>
+  <p>
+As time goes by, there may appear new realities that were never considered when training the AI model, thus making its decisions less correct and relevant to the situation.
+  </p>
+
+  <h3>Outdated Policies</h3>
+  <p>
+ The autonomous AI keeps applying rules and premises that made perfect sense at the time of its creation but do not anymore.
+  </p>
+
+  <h3>Security Updates</h3>
+  <p>
+Any piece of software requires maintenance and patching of the code it relies on. For the lack of an owner, such patches will not come.
+  </p>
+
+  <h3>Accountability</h3>
+  <p>
+There should be somebody responsible for the decision made by AI. If it is not clear whose fault it is, this poses a serious issue of responsibility.  </p>
+
+  <h3>Human Oversight</h3>
+  <p>
+The autonomy of an AI system becomes dangerous when nobody has control over its decisions. This is one of the main issues discussed in the article.
+  </p>
+</section>
+
+<!-- ================= DIGITAL ESTATE SECURITY ================= -->
+<section class="content">
+  <h2>Digital Estate Security</h2>
+  <p>
+It is no different in individual cases as well; individuals also have digital assets which need to be transferred securely in much the same way as physical property.
+  </p>
+  <ul>
+    <li><strong>Passwords:</strong> Without having a proper plan in place, vital accounts will be out of reach forever once that individual dies.</li>
+    <li><strong>Encryption Keys:</strong> The personal encryption keys that protect confidential files can never be recovered if they aren’t recorded somewhere safely.</li>
+    <li><strong>Cloud Accounts:</strong> Files, pictures, messages, and other documents kept on the cloud will have to be planned for succession to be available to the next generation.</li>
+    <li><strong>Digital Identities:</strong> Identity-based online accounts can potentially be misused and go into limbo if left unattended.</li>
+    <li><strong>Cryptocurrency Wallets:</strong> The private key will be the only way to ever gain access again to the digital assets if it is not secured.</li>
+    <li><strong>Organizational Credentials:</strong> Access rights from an admin of one particular employee will be at risk if not transferred properly.</li>
+  </ul>
+  <p>
+Planning your digital estate, determining in advance who will have access to your accounts and keys, and on what terms, is already becoming equally important as regular estate planning.
+  </p>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 180" xmlns="http://www.w3.org/2000/svg">
+      <rect x="30" y="55" width="170" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="115" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Create Assets</text>
+
+      <line x1="200" y1="85" x2="245" y2="85" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c3)"></line>
+
+      <rect x="245" y="55" width="170" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="330" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Document Access</text>
+
+      <line x1="415" y1="85" x2="460" y2="85" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c3)"></line>
+
+      <rect x="460" y="55" width="170" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="545" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Assign Trustee</text>
+
+      <line x1="630" y1="85" x2="675" y2="85" stroke="#2b7fd6" stroke-width="2" marker-end="url(#c3)"></line>
+
+      <rect x="675" y="55" width="120" height="60" rx="10" fill="#0b3d78"></rect>
+      <text x="735" y="90" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff">Secure Transfer</text>
+
+      <defs>
+        <marker id="c3" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2b7fd6"></path>
+        </marker>
+      </defs>
+    </svg>
+    <p class="diagram-caption">Figure 5: Digital estate lifecycle</p>
+  </div>
+</section>
+
+<!-- ================= CAN SOFTWARE OUTLIVE ITS OWNER ================= -->
+<section class="content">
+  <h2>Can Software Outlive Its Legal Owner?</h2>
+  <p>
+Software certainly may continue operating after the person or company that owns the software legally passes away. The real problem is figuring out who will be accountable for the software.
+  </p>
+  <ul>
+    <li><strong>Open-Source Projects:</strong> A busy library can easily become critical infrastructure despite being managed by a sole volunteer, or even without any manager at all.</li>
+    <li><strong>Commercial Software:</strong> If a vendor goes bankrupt, its customers will be forced to operate a software package that lacks any official support and security patches.</li>
+    <li><strong>Licensing:</strong> Ambiguous or outdated license conditions might make it unclear who is entitled to provide maintenance for the now-unsupported software.</li>
+    <li><strong>Expired Domains:</strong>  In case a corporate domain expires, cybercriminals will often be able to acquire it in order to run their malicious sites under an existing well-known name.</li>
+    <li><strong>Abandoned Infrastructure:</strong> Systems and services that lack constant supervision often develop a number of unpatched vulnerabilities over time.</li>
+  </ul>
+  <p>
+ In many cases described above, the burden of the problem falls on those who end up with all the fragments in their hands – a community of users, a new vendor, or maybe no one at all.
+  </p>
+</section>
+
+<!-- ================= INTERGENERATIONAL ENGINEERING ================= -->
+<section class="content">
+  <h2>Security Engineering for Intergenerational Systems</h2>
+  <p>
+Designing security mechanisms to be resilient through future generations is only possible with specific design practices.
+  </p>
+  <ul>
+    <li><strong>Documentation:</strong> Documentation ensures that those who inherit the responsibility for the system after the original authors will be able to understand what it is all about.</li>
+    <li><strong>Automated Monitoring:</strong> Self-reporting anomalies in a system decrease dependence on the fact that someone notices a problem.</li>
+    <li><strong>Key Rotation:</strong> Key rotation helps to minimize the impact of having one compromised or misplaced key.</li>
+    <li><strong>Algorithm Upgrades:</strong> Cryptographic agility in the system from the beginning makes future upgrades easier.</li>
+    <li><strong>Disaster Recovery:</strong> Good recovery procedures guarantee survival of a system despite failure of the original authors.</li>
+    <li><strong>Succession Planning:</strong> Explicitly stating who becomes the owner of the system when people leave makes sure that there are no ownership gaps..</li>
+    <li><strong>Security Governance:</strong>  Policies and procedures are much more stable than any particular employee or administrator.</li>
+    <li><strong>Zero Trust Principles:</strong>Continuously validating access requests instead of depending on the internal policy decreases the dependence on memory of an organization.</li>
+    </ul>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 220" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="410" cy="110" r="70" fill="none" stroke="#2b7fd6" stroke-width="2" stroke-dasharray="4 4"></circle>
+      <rect x="365" y="85" width="90" height="50" rx="10" fill="#0b3d78"></rect>
+      <text x="410" y="115" text-anchor="middle" font-family="Inter" font-size="11" fill="#fff">System Core</text>
+
+      <rect x="150" y="20" width="140" height="45" rx="8" fill="#eef1f5" stroke="#2b7fd6"></rect>
+      <text x="220" y="47" text-anchor="middle" font-family="Inter" font-size="11" fill="#333c48">Documentation</text>
+
+      <rect x="530" y="20" width="140" height="45" rx="8" fill="#eef1f5" stroke="#2b7fd6"></rect>
+      <text x="600" y="47" text-anchor="middle" font-family="Inter" font-size="11" fill="#333c48">Monitoring</text>
+
+      <rect x="40" y="150" width="140" height="45" rx="8" fill="#eef1f5" stroke="#2b7fd6"></rect>
+      <text x="110" y="177" text-anchor="middle" font-family="Inter" font-size="11" fill="#333c48">Key Rotation</text>
+
+      <rect x="640" y="150" width="140" height="45" rx="8" fill="#eef1f5" stroke="#2b7fd6"></rect>
+      <text x="710" y="177" text-anchor="middle" font-family="Inter" font-size="11" fill="#333c48">Succession Plan</text>
+
+      <rect x="335" y="185" width="150" height="30" rx="8" fill="#eef1f5" stroke="#2b7fd6"></rect>
+      <text x="410" y="205" text-anchor="middle" font-family="Inter" font-size="11" fill="#333c48">Zero Trust</text>
+    </svg>
+    <p class="diagram-caption">Figure 6: Intergenerational security framework surrounding a stable system core</p>
+  </div>
+</section>
+
+<!-- ================= CIVILIZATIONAL DISCONTINUITY ================= -->
+<section class="content">
+  <h2>Infrastructure Design for Civilizational Disruption</h2>
+  <p>
+In the realm of longest-term thinking, there is also a need for resilience to deal with events that affect whole regions or civilizations, rather than just an individual business or organization
+  </p>
+  <ul>
+    <li><strong>Wars:</strong> Dispute can damage infrastructure and sever the connections to the people who usually keep things running.</li>
+    <li><strong>Natural Disasters:</strong> Natural disasters like earthquakes, floods, or even blackouts can isolate systems from their normal supporting network.</li>
+    <li><strong>Political Collapse:</strong> Political change can result in governments being unable to take control of or fund a public system.</li>
+    <li><strong>Economic Collapse:</strong> Economic collapse can lead to organizations suddenly ceasing to exist, taking with them their ability to provide maintenance.</li>
+    <li><strong>Long-Term Communication Loss:</strong> Certain systems – particularly those in space or far-flung locations – may require continued safety even when they are totally disconnected from outside contact.</li>
+  </ul>
+  <p>
+    Systems designed to be resilient in this way tend to assume a default state that is stable when they are disconnected, rather than having the assumption that assistance will come automatically.
+  </p>
+
+  <div class="diagram-card">
+    <svg viewBox="0 0 820 200" xmlns="http://www.w3.org/2000/svg">
+      <rect x="30" y="70" width="180" height="60" rx="10" fill="#0b3d78"></rect>
+      <text x="120" y="105" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff">Stable Core System</text>
+
+      <line x1="210" y1="80" x2="260" y2="50" stroke="#5b6473" stroke-width="1.5" stroke-dasharray="3 3"></line>
+      <text x="290" y="45" text-anchor="middle" font-family="Inter" font-size="11" fill="#5b6473">War / Conflict</text>
+
+      <line x1="210" y1="100" x2="260" y2="100" stroke="#5b6473" stroke-width="1.5" stroke-dasharray="3 3"></line>
+      <text x="330" y="104" text-anchor="middle" font-family="Inter" font-size="11" fill="#5b6473">Natural Disaster</text>
+
+      <line x1="210" y1="120" x2="260" y2="150" stroke="#5b6473" stroke-width="1.5" stroke-dasharray="3 3"></line>
+      <text x="300" y="165" text-anchor="middle" font-family="Inter" font-size="11" fill="#5b6473">Economic Collapse</text>
+
+      <rect x="600" y="70" width="180" height="60" rx="10" fill="#eef1f5" stroke="#2b7fd6" stroke-width="1.5"></rect>
+      <text x="690" y="95" text-anchor="middle" font-family="Inter" font-size="12" fill="#0b3d78" font-weight="600">Safe Default State</text>
+      <text x="690" y="115" text-anchor="middle" font-family="Inter" font-size="10" fill="#5b6473">No external help assumed</text>
+
+      <line x1="210" y1="100" x2="600" y2="100" stroke="#2b7fd6" stroke-width="2" stroke-dasharray="0" marker-end="url(#c4)" opacity="0"></line>
+      <path d="M210 100 Q 400 100 600 100" stroke="#2b7fd6" stroke-width="2" fill="none" marker-end="url(#c4)"></path>
+
+      <defs>
+        <marker id="c4" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+          <path d="M0,0 L8,4 L0,8 Z" fill="#2b7fd6"></path>
+        </marker>
+      </defs>
+    </svg>
+    <p class="diagram-caption">Figure 7: Civilizational continuity architecture, defaulting to a safe state under disruption</p>
+  </div>
+</section>
+
+<!-- ================= TABLES ================= -->
+<section class="content">
+  <h2>Comparing the Challenges</h2>
+
+  <h3>Long-Lived Systems vs Security Challenges</h3>
+  <table>
+    <thead>
+      <tr><th>System Type</th><th>Primary Security Challenge</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Spacecraft</td><td>No physical access for repairs after launch</td></tr>
+      <tr><td>National Archives</td><td>Proving data integrity across many decades</td></tr>
+      <tr><td>Industrial Control Systems</td><td>Long hardware refresh cycles delaying updates</td></tr>
+      <tr><td>Medical Records</td><td>Confidentiality requirements spanning a full lifetime</td></tr>
+      <tr><td>Blockchain Networks</td><td>Sustaining decentralized trust without central ownership</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Traditional Security vs Long-Term Security</h3>
+  <table>
+    <thead>
+      <tr><th>Aspect</th><th>Traditional Security</th><th>Long-Term Security</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Time Horizon</td><td>Months to a few years</td><td>Decades to generations</td></tr>
+      <tr><td>Ownership</td><td>Assumed to be stable</td><td>Must be explicitly planned for change</td></tr>
+      <tr><td>Cryptography</td><td>Chosen for current strength</td><td>Chosen for upgradeability over time</td></tr>
+      <tr><td>Maintenance</td><td>Relies on active staff</td><td>Relies on automation and documentation</td></tr>
+      <tr><td>Failure Assumption</td><td>Support is available if something breaks</td><td>System must fail safely with no support</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Future Risks vs Recommended Controls</h3>
+  <table>
+    <thead>
+      <tr><th>Future Risk</th><th>Recommended Control</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Quantum computing breaking current encryption</td><td>Cryptographic agility and planned algorithm migration</td></tr>
+      <tr><td>Loss of institutional knowledge</td><td>Thorough, maintained documentation</td></tr>
+      <tr><td>Orphaned ownership</td><td>Clear succession planning and governance</td></tr>
+      <tr><td>Model drift in autonomous AI</td><td>Scheduled review and retraining processes</td></tr>
+      <tr><td>Large-scale disruption or disaster</td><td>Safe default states and offline resilience</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ================= CONCLUSION ================= -->
+<section class="content">
+  <h2>Conclusion</h2>
+  <p>
+The concept of cybersecurity has often been viewed as that of defending current technology from current threats. However, with more and more technologies becoming infrastructures designed to last many years, and even much longer than the life spans of those who created them, this perspective needs to be rethought.  </p>
+  <p>
+Designing secure systems through all generations involves preparation for changes in cryptography, ambiguous ownership, diminishing human control, and perhaps even catastrophic change. It involves designing knowing that one day the designers themselves will no longer exist, and yet creating the system such that it remains trustable without their presence. With regard to the question posed by this article at the outset, the answer is yes, it is possible to design secure digital systems that outlast the designers who created them, but only if that is the intention from the start.
+  </p>
+</section>
+
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0;">
+      Written by Riya Dhakad·
+      <a href="https://www.linkedin.com/in/riya-dhakad-9901062a0/" target="_blank" rel="noopener noreferrer" style="color:var(--blue-700); text-decoration:none; font-weight:600;">LinkedIn</a>
+    </p>
+  </div>
+</footer>
+
+
+
+</body></html>
